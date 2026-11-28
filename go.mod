@@ -3,7 +3,7 @@ module github.com/oldsj/cluster-autoscaler-wol-provider
 go 1.27.4
 
 require (
-	github.com/siderolabs/talos/pkg/machinery v1.14.6
+	github.com/siderolabs/talos/pkg/machinery v1.14.7
 	golang.org/x/crypto v0.58.0
 	golang.org/x/net v0.62.0
 	google.golang.org/grpc v1.85.0
